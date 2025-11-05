@@ -5,26 +5,40 @@ publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.9.0
+  sdk: '>=3.1.0 <4.0.0'  
 
 dependencies:
   flutter:
     sdk: flutter
+  audioplayers: ^5.2.1
+  geolocator: ^9.0.0
+  light_sensor:
+    path: ./packages/light_sensor-2.0.2
+  record: ^6.1.2
+  flutter_map: ^4.0.0
+  latlong2: ^0.8.1
+  sensors_plus: ^3.0.0
+  flutter_secure_storage: ^9.0.0
+  permission_handler: ^11.3.1
+  geocoding: ^2.1.0
+  shared_preferences: ^2.2.3
+  just_audio: ^0.9.36
+  audio_video_progress_bar: ^1.0.1
+  flutter_sound: ^9.2.13
+  cupertino_icons: ^1.0.6
+  http: ^0.13.6
+  path_provider: ^2.1.5
+  crypto: ^3.0.7
 
-  cupertino_icons: ^1.0.8
-  Audioplayers: ^6.0.0
-  http: ^1.5.0
-  flutter_secure_storage: ^9.2.4
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-
   flutter_lints: ^5.0.0
 
 flutter:
   uses-material-design: true
 
   assets:
-    - assets/audio/
     - assets/img/
+    - assets/audio/
